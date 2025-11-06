@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "firstName": "Alex",
+      "lastName": "Smith",
+      "email": "alex.smith@example.com",
+      "password": "$2a$10$vU9eF5a.1oY/Q2S2p.P1x.XzXp9sQp8zO2/3tY6wz9t.0O8K1/Qy",
+      "isVerified": true,
+      "verificationToken": null
+    }
+  ]
+}
